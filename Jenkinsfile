@@ -24,7 +24,7 @@ pipeline{
                 bat 'java -cp . App'
             }
         }
-          }
+    }     
 post{
     success{
         echo ' CI Pipeline completed successfully'
@@ -32,5 +32,5 @@ post{
     failure{
         echo ' CI Pipeline failed'
     }
-    }
+  }
 }
